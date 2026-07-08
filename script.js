@@ -119,9 +119,9 @@ function initializeSocialCards() {
                     break;
                 case 'Zalo':
                     if (isMobile()) {
-                        window.open('zalo://conversation?phone=0815771210');
+                        window.location.href = 'zalo://conversation?phone=84815771210';
                     } else {
-                        showToast('Zalo: 0815771210 — Vui lòng mở ứng dụng Zalo để liên hệ');
+                        window.open('https://zalo.me/84815771210', '_blank');
                     }
                     break;
                 case 'Discord':
